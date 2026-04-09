@@ -1,0 +1,40 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    color: red;
+}
+input {
+    border: 1px solid greenyellow;
+    color: green;
+}
+
+input::placeholder{
+    color: black;
+}
+
+p {
+    color: blue;
+    /*Palagrafo na cor azul*/
+}
+
+p::first-letter {
+    color: red;
+    /*primeira letra*/
+}
+
+p::first-line{
+    color: yellow
+    /* a primeira linha*/
+}
+
+a::before{
+    content: "➝"
+}
+
+a::after{
+    content: "☚"
+}
